@@ -15,6 +15,8 @@ A writer reviewing a school library proposal might make this edit.
 | 2 | Our library should stay open longer. |
 | 3 | Our library should stay open until six so students can study after practice. |
 
+![DraftTrail showing the original wording struck through and the replacement highlighted](draft-comparison.png)
+
 DraftTrail highlights the replacement of “longer” with a specific closing time and a reason. A teacher can ask what prompted the change. The comparison groups edits into one span, so separate changes can include unchanged words in between.
 
 ## How do I share a revision report?
@@ -30,15 +32,6 @@ The report includes the current text and revision statistics. Earlier draft bodi
 - **Storage** — One document, up to 30 snapshots and 30,000 UTF-16 code units per text. Editing continues when the snapshot limit is reached, but no further snapshots are added.
 - **Shared devices** — Local browser storage is unencrypted and can retain passages removed from later drafts. Clearing site data can erase history.
 - **Authorship** — Timestamps and local records can change. The timeline cannot prove who wrote a text or detect AI use. A paste count records events, not their source.
-
-## تتبّع المسودات العربية دون إنترنت
-
-يساعد DraftTrail الكاتب على مقارنة مسودتين متتاليتين ومعرفة ما تغيّر قبل مشاركة تقرير المراجعة مع معلّم أو محرّر.
-
-- قبل التعديل «نحتاج إلى مكتبة أكبر».
-- بعد التعديل «نحتاج إلى مكتبة تتّسع لفصلين وقت المطالعة».
-
-يستطيع المعلّم هنا أن يسأل الكاتب كيف حدّد السعة المطلوبة. يعرض التقرير النص الحالي وإحصاءات المراجعة، وتبقى المسودات السابقة محفوظة محليًا دون تشفير. لا يثبت السجل هوية الكاتب.
 
 ## Demo and acquisition
 
